@@ -6,14 +6,44 @@ How does visual distribution shift affect a closed-loop embodied drone agent’s
 
 ## Project Goal
 
-This project builds a simulated autonomous drone inspection stack using ROS2, PX4, and Gazebo. The drone will follow inspection waypoints, process camera input, detect targets/defects, and evaluate performance under degraded visual conditions such as blur, low light, noise, and dropped frames.
+This project builds a simulated autonomous drone inspection stack using ROS2, PX4, and Gazebo. The drone will follow inspection waypoints, process camera input, detect inspection targets, and evaluate performance under degraded visual conditions such as blur, low light, noise, and dropped frames.
 
-## Current Progress
+## Current Status
 
-- [x] ROS2 installed and verified
+- [x] ROS2 Humble installed in WSL
+- [x] ROS2 talker/listener communication verified
+- [x] GitHub SSH setup completed from WSL
+- [x] VS Code Remote WSL connected to project folder
 - [ ] PX4 SITL installed
 - [ ] Gazebo simulation running
-- [ ] Drone takeoff/landing
-- [ ] Waypoint mission
+- [ ] Simulated drone takeoff/landing
+- [ ] Basic waypoint mission
 - [ ] Position logging
 - [ ] First result plot
+
+## Planned System Architecture
+
+Camera / pose data  
+→ perception node  
+→ mission planner  
+→ PX4 offboard control  
+→ simulated drone  
+→ logging and evaluation
+
+## Planned Metrics
+
+- Mission success rate
+- Waypoint error
+- Path length
+- Detection rate
+- Detection confidence
+- Recovery time
+- Failure mode type
+
+## Planned Failure Modes
+
+- Visual degradation causes missed detection
+- Dropped frames delay reaction
+- Low light reduces detection confidence
+- Waypoint tracking failure
+- Obstacle avoidance failure
