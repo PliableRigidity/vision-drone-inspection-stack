@@ -14,9 +14,9 @@ This project builds a simulated autonomous drone inspection stack using ROS2, PX
 - [x] ROS2 talker/listener communication verified
 - [x] GitHub SSH setup completed from WSL
 - [x] VS Code Remote WSL connected to project folder
-- [ ] PX4 SITL installed
-- [ ] Gazebo simulation running
-- [ ] Simulated drone takeoff/landing
+- [x] PX4 SITL installed
+- [x] Gazebo simulation running
+- [x] Simulated drone takeoff/landing
 - [ ] Basic waypoint mission
 - [ ] Position logging
 - [ ] First result plot
