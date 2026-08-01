@@ -1,0 +1,137 @@
+[0.187s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.187s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=32, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x73f21e24c5e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73f21e351de0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73f21e351de0>>)
+[0.331s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.331s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.331s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.331s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.332s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.332s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.332s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.332s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.342s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'ignore'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'ignore_ament_install'
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extensions ['colcon_pkg']
+[0.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/Micro-XRCE-DDS-Agent) by extension 'colcon_pkg'
+[0.343s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting type 'cmake' of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.343s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting name 'microxrcedds_agent' of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg
+[0.343s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Micro-XRCE-DDS-Agent' with type 'cmake' and name 'microxrcedds_agent'
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.343s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.344s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.359s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/Micro-XRCE-DDS-Agent' from colcon.pkg: {'name': 'microxrcedds_agent', 'type': 'cmake', 'dependencies': ['fastcdr', 'fastrtps'], 'cmake-args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']}
+[0.360s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.360s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.363s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[0.369s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_args' from command line to 'None'
+[0.388s] Level 5:colcon.colcon_core.verb:overwrite package 'microxrcedds_agent' build argument 'cmake_args' from package metadata with '['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']' (before: 'None')
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target' from command line to 'None'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.388s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.388s] DEBUG:colcon.colcon_core.verb:Building package 'microxrcedds_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent', 'merge_install': False, 'path': '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/src/Micro-XRCE-DDS-Agent', 'symlink_install': False, 'test_result_base': None}
+[0.388s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.388s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.389s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/src/Micro-XRCE-DDS-Agent'
+[0.393s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.393s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.393s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.399s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent': /usr/bin/cmake /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent
+[5.159s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/src/Micro-XRCE-DDS-Agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent
+[5.160s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent -- -j32 -l32
+[31.230s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --build /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent -- -j32 -l32
+[31.235s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent': /usr/bin/cmake --install /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent
+[31.259s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microxrcedds_agent)
+[31.260s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --install /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent
+[31.265s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent' for CMake module files
+[31.265s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent' for CMake config files
+[31.265s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'cmake_prefix_path')
+[31.265s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.ps1'
+[31.266s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.dsv'
+[31.267s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.sh'
+[31.268s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib'
+[31.268s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'ld_library_path_lib')
+[31.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.ps1'
+[31.268s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.dsv'
+[31.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.sh'
+[31.268s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/bin'
+[31.268s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'path')
+[31.268s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.ps1'
+[31.269s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.dsv'
+[31.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.sh'
+[31.269s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/pkgconfig/microxrcedds_agent.pc'
+[31.269s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/python3.10/site-packages'
+[31.269s] Level 1:colcon.colcon_core.environment:checking '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/bin'
+[31.269s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'pythonscriptspath')
+[31.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.ps1'
+[31.270s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.dsv'
+[31.270s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.sh'
+[31.270s] INFO:colcon.colcon_core.shell:Creating package script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.ps1'
+[31.271s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.dsv'
+[31.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.sh'
+[31.272s] INFO:colcon.colcon_core.shell:Creating package script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.bash'
+[31.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.zsh'
+[31.274s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/colcon-core/packages/microxrcedds_agent)
+[31.274s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[31.274s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[31.274s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[31.275s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[31.345s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[31.345s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[31.345s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[31.345s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[31.361s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[31.361s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[31.362s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/local_setup.ps1'
+[31.363s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/_local_setup_util_ps1.py'
+[31.364s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/setup.ps1'
+[31.364s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/local_setup.sh'
+[31.365s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/_local_setup_util_sh.py'
+[31.365s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/setup.sh'
+[31.366s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/local_setup.bash'
+[31.366s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/setup.bash'
+[31.367s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/local_setup.zsh'
+[31.367s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/setup.zsh'

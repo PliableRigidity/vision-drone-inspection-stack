@@ -1,0 +1,1 @@
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/ros2_ws/build/px4_msgs/ament_cmake_environment_hooks/local_setup.bash

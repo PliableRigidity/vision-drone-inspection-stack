@@ -1,0 +1,1 @@
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/ros2_ws/build/px4_msgs/rosidl_generator_py/px4_msgs/msg/_gpio_config.py

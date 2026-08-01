@@ -1,0 +1,895 @@
+[0.000000] (-) TimerEvent: {}
+[0.000534] (microxrcedds_agent) JobQueued: {'identifier': 'microxrcedds_agent', 'dependencies': OrderedDict()}
+[0.000549] (microxrcedds_agent) JobStarted: {'identifier': 'microxrcedds_agent'}
+[0.008015] (microxrcedds_agent) JobProgress: {'identifier': 'microxrcedds_agent', 'progress': 'cmake'}
+[0.008659] (microxrcedds_agent) Command: {'cmd': ['/usr/bin/cmake', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/src/Micro-XRCE-DDS-Agent', '-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON', '-DCMAKE_INSTALL_PREFIX=/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent'], 'cwd': '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ishaan'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('HOME', '/home/ishaan'), ('OLDPWD', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ishaan'), ('NAME', 'AFTERSHOCK90'), ('WSL_INTEROP', '/run/WSL/263_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ishaan/.local/bin:/home/ishaan/.omnara/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA/CUDNN/v9.5/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python310/Scripts:/mnt/c/cuda/bin:/mnt/c/cuda/include:/mnt/c/cuda/lib/x64:/mnt/c/Users/ishaa/AppData/Local/Programs/Python/Python38/Scripts:/mnt/c/Program Files/Tailscale/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/ProgramData/chocolatey/bin/ffmpeg.exe:/mnt/c/Program Files/Git/cmd:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/Program Files/MATLAB/R2025b/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/IshaanV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/IshaanV/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Ollama:/mnt/c/Users/IshaanV/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Antigravity/bin:/mnt/c/users/ishaanv/appdata/roaming/python/python313/scripts:/mnt/c/users/ishaanv/.local/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Obsidian:/mnt/c/Users/IshaanV/AppData/Local/Programs/Antigravity IDE/bin:/mnt/c/Users/IshaanV/.bun/bin:/mnt/c/Users/IshaanV/AppData/Local/OpenJarvis/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('WT_SESSION', 'c358c514-8705-4d02-b4ba-fd28ab8075d6'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[0.100052] (-) TimerEvent: {}
+[0.200334] (-) TimerEvent: {}
+[0.210357] (microxrcedds_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.300432] (-) TimerEvent: {}
+[0.400673] (-) TimerEvent: {}
+[0.500908] (-) TimerEvent: {}
+[0.601203] (-) TimerEvent: {}
+[0.701563] (-) TimerEvent: {}
+[0.801955] (-) TimerEvent: {}
+[0.902275] (-) TimerEvent: {}
+[0.926025] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.002407] (-) TimerEvent: {}
+[1.102826] (-) TimerEvent: {}
+[1.141742] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.146446] (microxrcedds_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.147985] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.148789] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.202947] (-) TimerEvent: {}
+[1.303250] (-) TimerEvent: {}
+[1.403642] (-) TimerEvent: {}
+[1.503949] (-) TimerEvent: {}
+[1.594654] (microxrcedds_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.604111] (-) TimerEvent: {}
+[1.704498] (-) TimerEvent: {}
+[1.804825] (-) TimerEvent: {}
+[1.905133] (-) TimerEvent: {}
+[2.005411] (-) TimerEvent: {}
+[2.105687] (-) TimerEvent: {}
+[2.206003] (-) TimerEvent: {}
+[2.306288] (-) TimerEvent: {}
+[2.366217] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.406417] (-) TimerEvent: {}
+[2.506715] (-) TimerEvent: {}
+[2.563338] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.568532] (microxrcedds_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.568787] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.568989] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.606864] (-) TimerEvent: {}
+[2.707207] (-) TimerEvent: {}
+[2.807509] (-) TimerEvent: {}
+[2.907815] (-) TimerEvent: {}
+[3.008133] (-) TimerEvent: {}
+[3.108415] (-) TimerEvent: {}
+[3.208681] (-) TimerEvent: {}
+[3.309013] (-) TimerEvent: {}
+[3.409263] (-) TimerEvent: {}
+[3.509567] (-) TimerEvent: {}
+[3.609810] (-) TimerEvent: {}
+[3.710084] (-) TimerEvent: {}
+[3.810375] (-) TimerEvent: {}
+[3.910673] (-) TimerEvent: {}
+[4.010928] (-) TimerEvent: {}
+[4.111177] (-) TimerEvent: {}
+[4.211426] (-) TimerEvent: {}
+[4.311660] (-) TimerEvent: {}
+[4.401526] (microxrcedds_agent) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.411812] (-) TimerEvent: {}
+[4.512067] (-) TimerEvent: {}
+[4.575000] (microxrcedds_agent) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.575224] (microxrcedds_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.612184] (-) TimerEvent: {}
+[4.712475] (-) TimerEvent: {}
+[4.755407] (microxrcedds_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.756020] (microxrcedds_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.764771] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.766817] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[4.767779] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent\n'}
+[4.770189] (microxrcedds_agent) CommandEnded: {'returncode': 0}
+[4.770616] (microxrcedds_agent) JobProgress: {'identifier': 'microxrcedds_agent', 'progress': 'build'}
+[4.771320] (microxrcedds_agent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent', '--', '-j32', '-l32'], 'cwd': '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ishaan'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('HOME', '/home/ishaan'), ('OLDPWD', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ishaan'), ('NAME', 'AFTERSHOCK90'), ('WSL_INTEROP', '/run/WSL/263_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ishaan/.local/bin:/home/ishaan/.omnara/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA/CUDNN/v9.5/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python310/Scripts:/mnt/c/cuda/bin:/mnt/c/cuda/include:/mnt/c/cuda/lib/x64:/mnt/c/Users/ishaa/AppData/Local/Programs/Python/Python38/Scripts:/mnt/c/Program Files/Tailscale/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/ProgramData/chocolatey/bin/ffmpeg.exe:/mnt/c/Program Files/Git/cmd:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/Program Files/MATLAB/R2025b/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/IshaanV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/IshaanV/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Ollama:/mnt/c/Users/IshaanV/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Antigravity/bin:/mnt/c/users/ishaanv/appdata/roaming/python/python313/scripts:/mnt/c/users/ishaanv/.local/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Obsidian:/mnt/c/Users/IshaanV/AppData/Local/Programs/Antigravity IDE/bin:/mnt/c/Users/IshaanV/.bun/bin:/mnt/c/Users/IshaanV/AppData/Local/OpenJarvis/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('WT_SESSION', 'c358c514-8705-4d02-b4ba-fd28ab8075d6'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[4.795455] (microxrcedds_agent) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'microxrcedds_client'\x1b[0m\n"}
+[4.812592] (-) TimerEvent: {}
+[4.829937] (microxrcedds_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mPerforming download step (git clone) for 'microxrcedds_client'\x1b[0m\n"}
+[4.840243] (microxrcedds_agent) StderrLine: {'line': b"Cloning into 'microxrcedds_client'...\n"}
+[4.912696] (-) TimerEvent: {}
+[5.013046] (-) TimerEvent: {}
+[5.113622] (-) TimerEvent: {}
+[5.214116] (-) TimerEvent: {}
+[5.314591] (-) TimerEvent: {}
+[5.415325] (-) TimerEvent: {}
+[5.516022] (-) TimerEvent: {}
+[5.616377] (-) TimerEvent: {}
+[5.716675] (-) TimerEvent: {}
+[5.816917] (-) TimerEvent: {}
+[5.917325] (-) TimerEvent: {}
+[5.933794] (microxrcedds_agent) StderrLine: {'line': b'HEAD is now at 0c6743f Release v2.4.2\n'}
+[5.961364] (microxrcedds_agent) StdoutLine: {'line': b"[ 18%] \x1b[34m\x1b[1mPerforming update step for 'microxrcedds_client'\x1b[0m\n"}
+[5.973295] (microxrcedds_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo patch step for 'microxrcedds_client'\x1b[0m\n"}
+[5.984248] (microxrcedds_agent) StdoutLine: {'line': b"[ 31%] \x1b[34m\x1b[1mPerforming configure step for 'microxrcedds_client'\x1b[0m\n"}
+[5.988068] (microxrcedds_agent) StdoutLine: {'line': b'loading initial cache file /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/tmp/microxrcedds_client-cache-.cmake\n'}
+[6.017505] (-) TimerEvent: {}
+[6.117735] (-) TimerEvent: {}
+[6.176604] (microxrcedds_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[6.217834] (-) TimerEvent: {}
+[6.318079] (-) TimerEvent: {}
+[6.418335] (-) TimerEvent: {}
+[6.518619] (-) TimerEvent: {}
+[6.618890] (-) TimerEvent: {}
+[6.624516] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[6.719011] (-) TimerEvent: {}
+[6.764898] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[6.768721] (microxrcedds_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[6.768881] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[6.769082] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[6.819115] (-) TimerEvent: {}
+[6.905344] (microxrcedds_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[6.919189] (-) TimerEvent: {}
+[7.019393] (-) TimerEvent: {}
+[7.119633] (-) TimerEvent: {}
+[7.219891] (-) TimerEvent: {}
+[7.320156] (-) TimerEvent: {}
+[7.321837] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[7.420277] (-) TimerEvent: {}
+[7.520608] (-) TimerEvent: {}
+[7.620968] (-) TimerEvent: {}
+[7.663585] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[7.667398] (microxrcedds_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[7.667550] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[7.667796] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[7.721087] (-) TimerEvent: {}
+[7.821342] (-) TimerEvent: {}
+[7.921601] (-) TimerEvent: {}
+[8.021866] (-) TimerEvent: {}
+[8.122155] (-) TimerEvent: {}
+[8.222412] (-) TimerEvent: {}
+[8.322663] (-) TimerEvent: {}
+[8.422973] (-) TimerEvent: {}
+[8.523267] (-) TimerEvent: {}
+[8.623521] (-) TimerEvent: {}
+[8.723813] (-) TimerEvent: {}
+[8.824088] (-) TimerEvent: {}
+[8.924345] (-) TimerEvent: {}
+[9.024651] (-) TimerEvent: {}
+[9.124933] (-) TimerEvent: {}
+[9.200780] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[9.202914] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[9.203269] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build\n'}
+[9.212917] (microxrcedds_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mPerforming build step for 'microxrcedds_client'\x1b[0m\n"}
+[9.225077] (-) TimerEvent: {}
+[9.230741] (microxrcedds_agent) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'microcdr'\x1b[0m\n"}
+[9.262772] (microxrcedds_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mPerforming download step (git clone) for 'microcdr'\x1b[0m\n"}
+[9.271506] (microxrcedds_agent) StderrLine: {'line': b"Cloning into 'microcdr'...\n"}
+[9.325291] (-) TimerEvent: {}
+[9.425660] (-) TimerEvent: {}
+[9.526285] (-) TimerEvent: {}
+[9.626879] (-) TimerEvent: {}
+[9.727404] (-) TimerEvent: {}
+[9.827917] (-) TimerEvent: {}
+[9.928450] (-) TimerEvent: {}
+[10.006211] (microxrcedds_agent) StderrLine: {'line': b'HEAD is now at 3d1b177 Release v2.0.1\n'}
+[10.028579] (-) TimerEvent: {}
+[10.029693] (microxrcedds_agent) StdoutLine: {'line': b"[ 18%] \x1b[34m\x1b[1mPerforming update step for 'microcdr'\x1b[0m\n"}
+[10.041152] (microxrcedds_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo patch step for 'microcdr'\x1b[0m\n"}
+[10.051196] (microxrcedds_agent) StdoutLine: {'line': b"[ 31%] \x1b[34m\x1b[1mPerforming configure step for 'microcdr'\x1b[0m\n"}
+[10.055203] (microxrcedds_agent) StdoutLine: {'line': b'loading initial cache file /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/tmp/microcdr-cache-.cmake\n'}
+[10.055587] (microxrcedds_agent) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[10.128720] (-) TimerEvent: {}
+[10.206639] (microxrcedds_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[10.228810] (-) TimerEvent: {}
+[10.329056] (-) TimerEvent: {}
+[10.429304] (-) TimerEvent: {}
+[10.529605] (-) TimerEvent: {}
+[10.629887] (-) TimerEvent: {}
+[10.701635] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[10.729992] (-) TimerEvent: {}
+[10.830227] (-) TimerEvent: {}
+[10.868226] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[10.872281] (microxrcedds_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[10.872499] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[10.872649] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[10.930327] (-) TimerEvent: {}
+[11.003467] (microxrcedds_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[11.030431] (-) TimerEvent: {}
+[11.130675] (-) TimerEvent: {}
+[11.230962] (-) TimerEvent: {}
+[11.331292] (-) TimerEvent: {}
+[11.431549] (-) TimerEvent: {}
+[11.521270] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[11.531638] (-) TimerEvent: {}
+[11.631860] (-) TimerEvent: {}
+[11.680125] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[11.684009] (microxrcedds_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[11.684165] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[11.684341] (microxrcedds_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[11.688769] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.690126] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[11.690548] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build\n'}
+[11.699408] (microxrcedds_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mPerforming build step for 'microcdr'\x1b[0m\n"}
+[11.716945] (microxrcedds_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mCreating directories for 'ucdr'\x1b[0m\n"}
+[11.732123] (-) TimerEvent: {}
+[11.748304] (microxrcedds_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo download step for 'ucdr'\x1b[0m\n"}
+[11.758860] (microxrcedds_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mNo update step for 'ucdr'\x1b[0m\n"}
+[11.769146] (microxrcedds_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mNo patch step for 'ucdr'\x1b[0m\n"}
+[11.779664] (microxrcedds_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mPerforming configure step for 'ucdr'\x1b[0m\n"}
+[11.783492] (microxrcedds_agent) StdoutLine: {'line': b'loading initial cache file /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build/ucdr-prefix/tmp/ucdr-cache-Release.cmake\n'}
+[11.788398] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[11.790783] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[11.791133] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-build\n'}
+[11.798776] (microxrcedds_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mPerforming build step for 'ucdr'\x1b[0m\n"}
+[11.816453] (microxrcedds_agent) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/microcdr.dir/src/c/common.c.o\x1b[0m\n'}
+[11.816760] (microxrcedds_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/basic.c.o\x1b[0m\n'}
+[11.816809] (microxrcedds_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/string.c.o\x1b[0m\n'}
+[11.816837] (microxrcedds_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/array.c.o\x1b[0m\n'}
+[11.816942] (microxrcedds_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/microcdr.dir/src/c/types/sequence.c.o\x1b[0m\n'}
+[11.832245] (-) TimerEvent: {}
+[11.932614] (-) TimerEvent: {}
+[12.032920] (-) TimerEvent: {}
+[12.113559] (microxrcedds_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library libmicrocdr.so\x1b[0m\n'}
+[12.133068] (-) TimerEvent: {}
+[12.233350] (-) TimerEvent: {}
+[12.255331] (microxrcedds_agent) StdoutLine: {'line': b'[100%] Built target microcdr\n'}
+[12.265982] (microxrcedds_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'ucdr'\x1b[0m\n"}
+[12.276436] (microxrcedds_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'ucdr'\x1b[0m\n"}
+[12.290174] (microxrcedds_agent) StdoutLine: {'line': b'Built target ucdr\n'}
+[12.300724] (microxrcedds_agent) StdoutLine: {'line': b"[ 43%] \x1b[34m\x1b[1mPerforming install step for 'microcdr'\x1b[0m\n"}
+[12.314491] (microxrcedds_agent) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target microcdr\x1b[0m\n'}
+[12.319598] (microxrcedds_agent) StdoutLine: {'line': b'[100%] Built target microcdr\n'}
+[12.327369] (microxrcedds_agent) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[12.331160] (microxrcedds_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[12.331372] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0.1\n'}
+[12.331481] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0\n'}
+[12.331558] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so\n'}
+[12.331664] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr\n'}
+[12.331761] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/microcdr.h\n'}
+[12.331833] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/visibility.h\n'}
+[12.331900] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/config.h\n'}
+[12.332148] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake\n'}
+[12.332228] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake\n'}
+[12.332290] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake\n'}
+[12.332369] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake\n'}
+[12.333411] (-) TimerEvent: {}
+[12.340229] (microxrcedds_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mCompleted 'microcdr'\x1b[0m\n"}
+[12.354238] (microxrcedds_agent) StdoutLine: {'line': b'[ 50%] Built target microcdr\n'}
+[12.363204] (microxrcedds_agent) StdoutLine: {'line': b"[ 56%] \x1b[34m\x1b[1mCreating directories for 'uclient'\x1b[0m\n"}
+[12.394572] (microxrcedds_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mNo download step for 'uclient'\x1b[0m\n"}
+[12.404855] (microxrcedds_agent) StdoutLine: {'line': b"[ 68%] \x1b[34m\x1b[1mNo update step for 'uclient'\x1b[0m\n"}
+[12.415158] (microxrcedds_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mNo patch step for 'uclient'\x1b[0m\n"}
+[12.425716] (microxrcedds_agent) StdoutLine: {'line': b"[ 81%] \x1b[34m\x1b[1mPerforming configure step for 'uclient'\x1b[0m\n"}
+[12.429782] (microxrcedds_agent) StdoutLine: {'line': b'loading initial cache file /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/uclient-prefix/tmp/uclient-cache-.cmake\n'}
+[12.431626] (microxrcedds_agent) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[12.433596] (-) TimerEvent: {}
+[12.433816] (microxrcedds_agent) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[12.533716] (-) TimerEvent: {}
+[12.574020] (microxrcedds_agent) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[12.574217] (microxrcedds_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[12.633834] (-) TimerEvent: {}
+[12.718257] (microxrcedds_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[12.718767] (microxrcedds_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[12.720096] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[12.725385] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[12.725737] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build\n'}
+[12.734251] (microxrcedds_agent) StdoutLine: {'line': b"[ 87%] \x1b[34m\x1b[1mPerforming build step for 'uclient'\x1b[0m\n"}
+[12.734341] (-) TimerEvent: {}
+[12.754235] (microxrcedds_agent) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_best_effort_stream.c.o\x1b[0m\n'}
+[12.754482] (microxrcedds_agent) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/input_reliable_stream.c.o\x1b[0m\n'}
+[12.754735] (microxrcedds_agent) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_best_effort_stream.c.o\x1b[0m\n'}
+[12.758720] (microxrcedds_agent) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/output_reliable_stream.c.o\x1b[0m\n'}
+[12.761125] (microxrcedds_agent) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_storage.c.o\x1b[0m\n'}
+[12.761220] (microxrcedds_agent) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/stream_id.c.o\x1b[0m\n'}
+[12.761592] (microxrcedds_agent) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/stream/seq_num.c.o\x1b[0m\n'}
+[12.762502] (microxrcedds_agent) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session.c.o\x1b[0m\n'}
+[12.762941] (microxrcedds_agent) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/session_info.c.o\x1b[0m\n'}
+[12.763457] (microxrcedds_agent) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/submessage.c.o\x1b[0m\n'}
+[12.765629] (microxrcedds_agent) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/object_id.c.o\x1b[0m\n'}
+[12.768916] (microxrcedds_agent) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/util/time.c.o\x1b[0m\n'}
+[12.769094] (microxrcedds_agent) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_subheader.c.o\x1b[0m\n'}
+[12.769581] (microxrcedds_agent) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/util/ping.c.o\x1b[0m\n'}
+[12.769838] (microxrcedds_agent) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_types.c.o\x1b[0m\n'}
+[12.769938] (microxrcedds_agent) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/serialization/xrce_header.c.o\x1b[0m\n'}
+[12.773308] (microxrcedds_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_ref.c.o\x1b[0m\n'}
+[12.774067] (microxrcedds_agent) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/common_create_entities.c.o\x1b[0m\n'}
+[12.776590] (microxrcedds_agent) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_xml.c.o\x1b[0m\n'}
+[12.780283] (microxrcedds_agent) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/write_access.c.o\x1b[0m\n'}
+[12.784424] (microxrcedds_agent) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/create_entities_bin.c.o\x1b[0m\n'}
+[12.784681] (microxrcedds_agent) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/core/session/read_access.c.o\x1b[0m\n'}
+[12.784833] (microxrcedds_agent) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport.c.o\x1b[0m\n'}
+[12.785097] (microxrcedds_agent) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/udp/udp_transport_posix.c.o\x1b[0m\n'}
+[12.785547] (microxrcedds_agent) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/stream_framing/stream_framing_protocol.c.o\x1b[0m\n'}
+[12.787387] (microxrcedds_agent) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport.c.o\x1b[0m\n'}
+[12.787570] (microxrcedds_agent) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/tcp/tcp_transport_posix.c.o\x1b[0m\n'}
+[12.788765] (microxrcedds_agent) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport.c.o\x1b[0m\n'}
+[12.789246] (microxrcedds_agent) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/ip/ip_posix.c.o\x1b[0m\n'}
+[12.790357] (microxrcedds_agent) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/discovery.c.o\x1b[0m\n'}
+[12.790745] (microxrcedds_agent) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/serial/serial_transport_posix.c.o\x1b[0m\n'}
+[12.793205] (microxrcedds_agent) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/transport/custom/custom_transport.c.o\x1b[0m\n'}
+[12.793426] (microxrcedds_agent) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/microxrcedds_client.dir/src/c/profile/discovery/transport/udp_transport_datagram_posix.c.o\x1b[0m\n'}
+[12.834617] (-) TimerEvent: {}
+[12.935174] (-) TimerEvent: {}
+[13.035534] (-) TimerEvent: {}
+[13.130170] (microxrcedds_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library libmicroxrcedds_client.so\x1b[0m\n'}
+[13.135627] (-) TimerEvent: {}
+[13.236115] (-) TimerEvent: {}
+[13.307268] (microxrcedds_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_client\n'}
+[13.319308] (microxrcedds_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'uclient'\x1b[0m\n"}
+[13.330135] (microxrcedds_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'uclient'\x1b[0m\n"}
+[13.336239] (-) TimerEvent: {}
+[13.344554] (microxrcedds_agent) StdoutLine: {'line': b'Built target uclient\n'}
+[13.356241] (microxrcedds_agent) StdoutLine: {'line': b"[ 43%] \x1b[34m\x1b[1mPerforming install step for 'microxrcedds_client'\x1b[0m\n"}
+[13.374030] (microxrcedds_agent) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target microxrcedds_client\x1b[0m\n'}
+[13.384056] (microxrcedds_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_client\n'}
+[13.393879] (microxrcedds_agent) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[13.398276] (microxrcedds_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[13.398479] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so.2.4.2\n'}
+[13.398643] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so.2.4\n'}
+[13.398776] (microxrcedds_agent) StdoutLine: {'line': b'-- Set runtime path of "/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so.2.4.2" to ""\n'}
+[13.398944] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/lib/libmicroxrcedds_client.so\n'}
+[13.399028] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client\n'}
+[13.399155] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile\n'}
+[13.399266] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/multithread\n'}
+[13.399449] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/multithread/multithread.h\n'}
+[13.399604] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport\n'}
+[13.399665] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/custom\n'}
+[13.399761] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/custom/custom_transport.h\n'}
+[13.399864] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial\n'}
+[13.400054] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport_posix.h\n'}
+[13.400143] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport.h\n'}
+[13.400235] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport_platform.h\n'}
+[13.400317] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h\n'}
+[13.400399] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/can\n'}
+[13.400516] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/can/can_transport.h\n'}
+[13.400553] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/can/can_transport_posix.h\n'}
+[13.400599] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/stream_framing\n'}
+[13.400683] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h\n'}
+[13.400716] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip\n'}
+[13.400828] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/ip.h\n'}
+[13.400863] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp\n'}
+[13.400889] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h\n'}
+[13.401038] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h\n'}
+[13.401116] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h\n'}
+[13.401200] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h\n'}
+[13.401282] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h\n'}
+[13.401445] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/udp/udp_transport.h\n'}
+[13.401550] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp\n'}
+[13.401584] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h\n'}
+[13.401610] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h\n'}
+[13.401635] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h\n'}
+[13.401737] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h\n'}
+[13.401773] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h\n'}
+[13.401800] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h\n'}
+[13.401825] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/discovery\n'}
+[13.402009] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/profile/discovery/discovery.h\n'}
+[13.402174] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/transport.h\n'}
+[13.402284] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/client.h\n'}
+[13.402479] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core\n'}
+[13.402522] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/communication\n'}
+[13.402632] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/communication/communication.h\n'}
+[13.402696] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/type\n'}
+[13.402797] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/type/xrce_types.h\n'}
+[13.402912] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session\n'}
+[13.402993] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/create_entities_ref.h\n'}
+[13.403069] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/session.h\n'}
+[13.403149] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/object_id.h\n'}
+[13.403274] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/write_access.h\n'}
+[13.403315] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream\n'}
+[13.403382] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/stream_storage.h\n'}
+[13.403451] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/output_best_effort_stream.h\n'}
+[13.403592] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/stream_id.h\n'}
+[13.403628] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/output_reliable_stream.h\n'}
+[13.403695] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/input_best_effort_stream.h\n'}
+[13.403840] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/seq_num.h\n'}
+[13.403882] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/input_reliable_stream.h\n'}
+[13.403950] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/stream/reliable_stream.h\n'}
+[13.404033] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/create_entities_xml.h\n'}
+[13.404175] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/create_entities_bin.h\n'}
+[13.404212] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/time_sync.h\n'}
+[13.404294] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/session_info.h\n'}
+[13.404374] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/read_access.h\n'}
+[13.404454] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/core/session/common_create_entities.h\n'}
+[13.404610] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/defines.h\n'}
+[13.404675] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/util\n'}
+[13.404705] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/util/ping.h\n'}
+[13.404729] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/util/time.h\n'}
+[13.404753] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/visibility.h\n'}
+[13.404775] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/include/uxr/client/config.h\n'}
+[13.405013] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake\n'}
+[13.405061] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake\n'}
+[13.405124] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake\n'}
+[13.405198] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake\n'}
+[13.405274] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1\n'}
+[13.405368] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib\n'}
+[13.405521] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib/libmicrocdr.so\n'}
+[13.405587] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib/libmicrocdr.so.2.0\n'}
+[13.405721] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/lib/libmicrocdr.so.2.0.1\n'}
+[13.405788] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include\n'}
+[13.405853] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr\n'}
+[13.405946] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr/config.h\n'}
+[13.406078] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr/microcdr.h\n'}
+[13.406197] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/include/ucdr/visibility.h\n'}
+[13.406236] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share\n'}
+[13.406318] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr\n'}
+[13.406420] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake\n'}
+[13.406524] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake\n'}
+[13.406610] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake\n'}
+[13.406754] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake\n'}
+[13.406791] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/temp_install/microxrcedds_client-2.4.2/..//microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake\n'}
+[13.416003] (microxrcedds_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mCompleted 'microxrcedds_client'\x1b[0m\n"}
+[13.431502] (microxrcedds_agent) StdoutLine: {'line': b'[ 50%] Built target microxrcedds_client\n'}
+[13.436321] (-) TimerEvent: {}
+[13.441242] (microxrcedds_agent) StdoutLine: {'line': b"[ 56%] \x1b[34m\x1b[1mCreating directories for 'uagent'\x1b[0m\n"}
+[13.475879] (microxrcedds_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mNo download step for 'uagent'\x1b[0m\n"}
+[13.487847] (microxrcedds_agent) StdoutLine: {'line': b"[ 68%] \x1b[34m\x1b[1mNo update step for 'uagent'\x1b[0m\n"}
+[13.500027] (microxrcedds_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mNo patch step for 'uagent'\x1b[0m\n"}
+[13.512308] (microxrcedds_agent) StdoutLine: {'line': b"[ 81%] \x1b[34m\x1b[1mPerforming configure step for 'uagent'\x1b[0m\n"}
+[13.516765] (microxrcedds_agent) StdoutLine: {'line': b'loading initial cache file /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/uagent-prefix/tmp/uagent-cache-.cmake\n'}
+[13.519764] (microxrcedds_agent) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[13.536433] (-) TimerEvent: {}
+[13.636685] (-) TimerEvent: {}
+[13.736949] (-) TimerEvent: {}
+[13.837206] (-) TimerEvent: {}
+[13.937505] (-) TimerEvent: {}
+[14.037782] (-) TimerEvent: {}
+[14.138062] (-) TimerEvent: {}
+[14.238309] (-) TimerEvent: {}
+[14.338572] (-) TimerEvent: {}
+[14.438818] (-) TimerEvent: {}
+[14.539059] (-) TimerEvent: {}
+[14.639315] (-) TimerEvent: {}
+[14.739590] (-) TimerEvent: {}
+[14.839838] (-) TimerEvent: {}
+[14.940076] (-) TimerEvent: {}
+[15.040354] (-) TimerEvent: {}
+[15.140677] (-) TimerEvent: {}
+[15.240964] (-) TimerEvent: {}
+[15.341256] (-) TimerEvent: {}
+[15.441542] (-) TimerEvent: {}
+[15.468373] (microxrcedds_agent) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):\n'}
+[15.468479] (microxrcedds_agent) StderrLine: {'line': b'  The package name passed to `find_package_handle_standard_args` (tinyxml2)\n'}
+[15.468507] (microxrcedds_agent) StderrLine: {'line': b'  does not match the name of the calling package (TinyXML2).  This can lead\n'}
+[15.468529] (microxrcedds_agent) StderrLine: {'line': b'  to problems in calling code that expects `find_package` result variables\n'}
+[15.468548] (microxrcedds_agent) StderrLine: {'line': b'  (e.g., `_FOUND`) to follow a certain pattern.\n'}
+[15.468568] (microxrcedds_agent) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[15.468588] (microxrcedds_agent) StderrLine: {'line': b'  cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)\n'}
+[15.468614] (microxrcedds_agent) StderrLine: {'line': b'  /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)\n'}
+[15.468632] (microxrcedds_agent) StderrLine: {'line': b'  CMakeLists.txt:153 (find_package)\n'}
+[15.468650] (microxrcedds_agent) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[15.468669] (microxrcedds_agent) StderrLine: {'line': b'\x1b[0m\n'}
+[15.468688] (microxrcedds_agent) StdoutLine: {'line': b'-- Found tinyxml2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  \n'}
+[15.505264] (microxrcedds_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[15.511033] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[15.520148] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[15.521430] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent\n'}
+[15.530108] (microxrcedds_agent) StdoutLine: {'line': b"[ 87%] \x1b[34m\x1b[1mPerforming build step for 'uagent'\x1b[0m\n"}
+[15.541635] (-) TimerEvent: {}
+[15.549364] (microxrcedds_agent) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o\x1b[0m\n'}
+[15.549468] (microxrcedds_agent) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o\x1b[0m\n'}
+[15.549804] (microxrcedds_agent) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o\x1b[0m\n'}
+[15.549961] (microxrcedds_agent) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o\x1b[0m\n'}
+[15.550054] (microxrcedds_agent) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o\x1b[0m\n'}
+[15.553277] (microxrcedds_agent) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o\x1b[0m\n'}
+[15.553422] (microxrcedds_agent) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o\x1b[0m\n'}
+[15.555455] (microxrcedds_agent) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o\x1b[0m\n'}
+[15.555744] (microxrcedds_agent) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o\x1b[0m\n'}
+[15.555957] (microxrcedds_agent) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o\x1b[0m\n'}
+[15.556866] (microxrcedds_agent) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o\x1b[0m\n'}
+[15.558293] (microxrcedds_agent) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o\x1b[0m\n'}
+[15.559531] (microxrcedds_agent) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o\x1b[0m\n'}
+[15.559651] (microxrcedds_agent) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o\x1b[0m\n'}
+[15.560374] (microxrcedds_agent) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o\x1b[0m\n'}
+[15.560572] (microxrcedds_agent) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o\x1b[0m\n'}
+[15.562962] (microxrcedds_agent) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o\x1b[0m\n'}
+[15.563267] (microxrcedds_agent) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o\x1b[0m\n'}
+[15.564958] (microxrcedds_agent) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o\x1b[0m\n'}
+[15.565448] (microxrcedds_agent) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o\x1b[0m\n'}
+[15.566484] (microxrcedds_agent) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o\x1b[0m\n'}
+[15.567014] (microxrcedds_agent) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o\x1b[0m\n'}
+[15.571114] (microxrcedds_agent) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o\x1b[0m\n'}
+[15.571521] (microxrcedds_agent) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o\x1b[0m\n'}
+[15.571676] (microxrcedds_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o\x1b[0m\n'}
+[15.571885] (microxrcedds_agent) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o\x1b[0m\n'}
+[15.571960] (microxrcedds_agent) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o\x1b[0m\n'}
+[15.572016] (microxrcedds_agent) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o\x1b[0m\n'}
+[15.573654] (microxrcedds_agent) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o\x1b[0m\n'}
+[15.573885] (microxrcedds_agent) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o\x1b[0m\n'}
+[15.574127] (microxrcedds_agent) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o\x1b[0m\n'}
+[15.580168] (microxrcedds_agent) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o\x1b[0m\n'}
+[15.642522] (-) TimerEvent: {}
+[15.744248] (-) TimerEvent: {}
+[15.849597] (-) TimerEvent: {}
+[15.950057] (-) TimerEvent: {}
+[16.050520] (-) TimerEvent: {}
+[16.125732] (microxrcedds_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o\x1b[0m\n'}
+[16.150897] (-) TimerEvent: {}
+[16.251392] (-) TimerEvent: {}
+[16.352140] (-) TimerEvent: {}
+[16.457616] (-) TimerEvent: {}
+[16.558108] (-) TimerEvent: {}
+[16.646955] (microxrcedds_agent) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o\x1b[0m\n'}
+[16.658265] (-) TimerEvent: {}
+[16.719054] (microxrcedds_agent) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/p2p/AgentDiscovererLinux.cpp.o\x1b[0m\n'}
+[16.758517] (-) TimerEvent: {}
+[16.766580] (microxrcedds_agent) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o\x1b[0m\n'}
+[16.858685] (-) TimerEvent: {}
+[16.959251] (-) TimerEvent: {}
+[17.061783] (-) TimerEvent: {}
+[17.162415] (-) TimerEvent: {}
+[17.263056] (-) TimerEvent: {}
+[17.365614] (-) TimerEvent: {}
+[17.466085] (-) TimerEvent: {}
+[17.566679] (-) TimerEvent: {}
+[17.669616] (-) TimerEvent: {}
+[17.770122] (-) TimerEvent: {}
+[17.870636] (-) TimerEvent: {}
+[17.973813] (-) TimerEvent: {}
+[18.074310] (-) TimerEvent: {}
+[18.083384] (microxrcedds_agent) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o\x1b[0m\n'}
+[18.157692] (microxrcedds_agent) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o\x1b[0m\n'}
+[18.174460] (-) TimerEvent: {}
+[18.242397] (microxrcedds_agent) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o\x1b[0m\n'}
+[18.274630] (-) TimerEvent: {}
+[18.286877] (microxrcedds_agent) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o\x1b[0m\n'}
+[18.341294] (microxrcedds_agent) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o\x1b[0m\n'}
+[18.377610] (-) TimerEvent: {}
+[18.478099] (-) TimerEvent: {}
+[18.578569] (-) TimerEvent: {}
+[18.681939] (-) TimerEvent: {}
+[18.782428] (-) TimerEvent: {}
+[18.882928] (-) TimerEvent: {}
+[18.983699] (-) TimerEvent: {}
+[19.044417] (microxrcedds_agent) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o\x1b[0m\n'}
+[19.083873] (-) TimerEvent: {}
+[19.184513] (-) TimerEvent: {}
+[19.289614] (-) TimerEvent: {}
+[19.390167] (-) TimerEvent: {}
+[19.490688] (-) TimerEvent: {}
+[19.591199] (-) TimerEvent: {}
+[19.691716] (-) TimerEvent: {}
+[19.792214] (-) TimerEvent: {}
+[19.897636] (-) TimerEvent: {}
+[19.998196] (-) TimerEvent: {}
+[20.098694] (-) TimerEvent: {}
+[20.199246] (-) TimerEvent: {}
+[20.299852] (-) TimerEvent: {}
+[20.402006] (-) TimerEvent: {}
+[20.505605] (-) TimerEvent: {}
+[20.606098] (-) TimerEvent: {}
+[20.706581] (-) TimerEvent: {}
+[20.807170] (-) TimerEvent: {}
+[20.909666] (-) TimerEvent: {}
+[21.010772] (-) TimerEvent: {}
+[21.111492] (-) TimerEvent: {}
+[21.213852] (-) TimerEvent: {}
+[21.314349] (-) TimerEvent: {}
+[21.417609] (-) TimerEvent: {}
+[21.518118] (-) TimerEvent: {}
+[21.536105] (microxrcedds_agent) StdoutLine: {'line': b'[ 86%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/ced/CedEntities.cpp.o\x1b[0m\n'}
+[21.618282] (-) TimerEvent: {}
+[21.718780] (-) TimerEvent: {}
+[21.819240] (-) TimerEvent: {}
+[21.921825] (-) TimerEvent: {}
+[22.022514] (-) TimerEvent: {}
+[22.123202] (-) TimerEvent: {}
+[22.225942] (-) TimerEvent: {}
+[22.326586] (-) TimerEvent: {}
+[22.429619] (-) TimerEvent: {}
+[22.515355] (microxrcedds_agent) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/ced/CedMiddleware.cpp.o\x1b[0m\n'}
+[22.529557] (microxrcedds_agent) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/p2p/InternalClientManager.cpp.o\x1b[0m\n'}
+[22.529895] (-) TimerEvent: {}
+[22.533754] (microxrcedds_agent) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/p2p/AgentDiscoverer.cpp.o\x1b[0m\n'}
+[22.630100] (-) TimerEvent: {}
+[22.730792] (-) TimerEvent: {}
+[22.747370] (microxrcedds_agent) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/p2p/InternalClient.cpp.o\x1b[0m\n'}
+[22.830968] (-) TimerEvent: {}
+[22.933603] (-) TimerEvent: {}
+[23.034280] (-) TimerEvent: {}
+[23.134967] (-) TimerEvent: {}
+[23.235518] (-) TimerEvent: {}
+[23.336127] (-) TimerEvent: {}
+[23.436720] (-) TimerEvent: {}
+[23.537272] (-) TimerEvent: {}
+[23.637892] (-) TimerEvent: {}
+[23.738392] (-) TimerEvent: {}
+[23.838942] (-) TimerEvent: {}
+[23.939670] (-) TimerEvent: {}
+[24.040330] (-) TimerEvent: {}
+[24.140873] (-) TimerEvent: {}
+[24.241393] (-) TimerEvent: {}
+[24.342024] (-) TimerEvent: {}
+[24.442539] (-) TimerEvent: {}
+[24.542978] (-) TimerEvent: {}
+[24.643523] (-) TimerEvent: {}
+[24.744038] (-) TimerEvent: {}
+[24.844543] (-) TimerEvent: {}
+[24.945101] (-) TimerEvent: {}
+[25.045688] (-) TimerEvent: {}
+[25.146227] (-) TimerEvent: {}
+[25.254051] (-) TimerEvent: {}
+[25.354568] (-) TimerEvent: {}
+[25.455042] (-) TimerEvent: {}
+[25.555506] (-) TimerEvent: {}
+[25.656082] (-) TimerEvent: {}
+[25.756579] (-) TimerEvent: {}
+[25.857191] (-) TimerEvent: {}
+[25.957810] (-) TimerEvent: {}
+[26.058440] (-) TimerEvent: {}
+[26.158933] (-) TimerEvent: {}
+[26.259485] (-) TimerEvent: {}
+[26.360063] (-) TimerEvent: {}
+[26.460435] (-) TimerEvent: {}
+[26.560778] (-) TimerEvent: {}
+[26.661119] (-) TimerEvent: {}
+[26.761429] (-) TimerEvent: {}
+[26.861794] (-) TimerEvent: {}
+[26.962187] (-) TimerEvent: {}
+[27.062567] (-) TimerEvent: {}
+[27.162903] (-) TimerEvent: {}
+[27.263238] (-) TimerEvent: {}
+[27.363605] (-) TimerEvent: {}
+[27.464047] (-) TimerEvent: {}
+[27.564541] (-) TimerEvent: {}
+[27.665031] (-) TimerEvent: {}
+[27.765330] (-) TimerEvent: {}
+[27.865683] (-) TimerEvent: {}
+[27.966124] (-) TimerEvent: {}
+[28.066603] (-) TimerEvent: {}
+[28.166978] (-) TimerEvent: {}
+[28.267277] (-) TimerEvent: {}
+[28.367640] (-) TimerEvent: {}
+[28.467940] (-) TimerEvent: {}
+[28.568258] (-) TimerEvent: {}
+[28.668861] (-) TimerEvent: {}
+[28.769153] (-) TimerEvent: {}
+[28.869418] (-) TimerEvent: {}
+[28.969848] (-) TimerEvent: {}
+[29.070131] (-) TimerEvent: {}
+[29.170397] (-) TimerEvent: {}
+[29.270708] (-) TimerEvent: {}
+[29.371023] (-) TimerEvent: {}
+[29.471287] (-) TimerEvent: {}
+[29.499234] (microxrcedds_agent) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX shared library libmicroxrcedds_agent.so\x1b[0m\n'}
+[29.571402] (-) TimerEvent: {}
+[29.671718] (-) TimerEvent: {}
+[29.772045] (-) TimerEvent: {}
+[29.872357] (-) TimerEvent: {}
+[29.972886] (-) TimerEvent: {}
+[30.034378] (microxrcedds_agent) StdoutLine: {'line': b'[ 96%] Built target microxrcedds_agent\n'}
+[30.043776] (microxrcedds_agent) StdoutLine: {'line': b'[ 98%] \x1b[32mBuilding CXX object CMakeFiles/MicroXRCEAgent.dir/microxrce_agent.cpp.o\x1b[0m\n'}
+[30.073053] (-) TimerEvent: {}
+[30.173534] (-) TimerEvent: {}
+[30.273830] (-) TimerEvent: {}
+[30.374143] (-) TimerEvent: {}
+[30.474472] (-) TimerEvent: {}
+[30.574739] (-) TimerEvent: {}
+[30.611511] (microxrcedds_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable MicroXRCEAgent\x1b[0m\n'}
+[30.674864] (-) TimerEvent: {}
+[30.775138] (-) TimerEvent: {}
+[30.800418] (microxrcedds_agent) StdoutLine: {'line': b'[100%] Built target MicroXRCEAgent\n'}
+[30.812191] (microxrcedds_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'uagent'\x1b[0m\n"}
+[30.823318] (microxrcedds_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'uagent'\x1b[0m\n"}
+[30.836746] (microxrcedds_agent) StdoutLine: {'line': b'Built target uagent\n'}
+[30.842008] (microxrcedds_agent) CommandEnded: {'returncode': 0}
+[30.842639] (microxrcedds_agent) JobProgress: {'identifier': 'microxrcedds_agent', 'progress': 'install'}
+[30.846537] (microxrcedds_agent) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent'], 'cwd': '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ishaan'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{61c54bbd-c2c6-5271-96e7-009a87ff44bf}'), ('HOME', '/home/ishaan'), ('OLDPWD', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack'), ('ROS_PYTHON_VERSION', '3'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ishaan'), ('NAME', 'AFTERSHOCK90'), ('WSL_INTEROP', '/run/WSL/263_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/ishaan/.local/bin:/home/ishaan/.omnara/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/NVIDIA/CUDNN/v9.5/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.4/libnvvp:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python312/:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python312/Scripts:/mnt/c/Users/Ishaan/AppData/Local/Programs/Python/Python310/Scripts:/mnt/c/cuda/bin:/mnt/c/cuda/include:/mnt/c/cuda/lib/x64:/mnt/c/Users/ishaa/AppData/Local/Programs/Python/Python38/Scripts:/mnt/c/Program Files/Tailscale/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/ProgramData/chocolatey/bin/ffmpeg.exe:/mnt/c/Program Files/Git/cmd:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.1.1/:/mnt/c/Program Files/MATLAB/R2025b/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python311/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python311/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/Scripts/:/mnt/c/Users/IshaanV/AppData/Local/Programs/Python/Python313/:/mnt/c/Users/IshaanV/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/IshaanV/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Ollama:/mnt/c/Users/IshaanV/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Antigravity/bin:/mnt/c/users/ishaanv/appdata/roaming/python/python313/scripts:/mnt/c/users/ishaanv/.local/bin:/mnt/c/Users/IshaanV/AppData/Local/Programs/Obsidian:/mnt/c/Users/IshaanV/AppData/Local/Programs/Antigravity IDE/bin:/mnt/c/Users/IshaanV/.bun/bin:/mnt/c/Users/IshaanV/AppData/Local/OpenJarvis/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('WT_SESSION', 'c358c514-8705-4d02-b4ba-fd28ab8075d6'), ('XDG_RUNTIME_DIR', '/mnt/wslg/runtime-dir'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[30.849731] (microxrcedds_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[30.849988] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.2.4.2\n'}
+[30.851500] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.2.4\n'}
+[30.851667] (microxrcedds_agent) StdoutLine: {'line': b'-- Set runtime path of "/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so.2.4.2" to ""\n'}
+[30.851705] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_agent.so\n'}
+[30.851759] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent\n'}
+[30.852031] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/AgentInstance.hpp\n'}
+[30.852140] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/Root.hpp\n'}
+[30.852180] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport\n'}
+[30.852259] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/custom\n'}
+[30.852348] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/custom/CustomAgent.hpp\n'}
+[30.852430] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/Server.hpp\n'}
+[30.852539] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial\n'}
+[30.852571] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp\n'}
+[30.852703] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h\n'}
+[30.852800] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp\n'}
+[30.852912] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp\n'}
+[30.852944] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp\n'}
+[30.852968] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp\n'}
+[30.852992] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/TransportRc.hpp\n'}
+[30.853030] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/can\n'}
+[30.853161] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp\n'}
+[30.853259] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint\n'}
+[30.853405] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp\n'}
+[30.853444] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp\n'}
+[30.853521] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp\n'}
+[30.853588] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp\n'}
+[30.853618] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp\n'}
+[30.853646] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp\n'}
+[30.853705] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery\n'}
+[30.853800] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp\n'}
+[30.853848] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp\n'}
+[30.853871] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp\n'}
+[30.854277] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/stream_framing\n'}
+[30.854491] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp\n'}
+[30.854576] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/p2p\n'}
+[30.854716] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp\n'}
+[30.854782] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp\n'}
+[30.854824] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/util\n'}
+[30.854919] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp\n'}
+[30.854997] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp\n'}
+[30.855164] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/SessionManager.hpp\n'}
+[30.855199] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp\n'}
+[30.855223] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp\n'}
+[30.855316] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp\n'}
+[30.855512] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp\n'}
+[30.855694] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp\n'}
+[30.855764] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp\n'}
+[30.855916] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp\n'}
+[30.855991] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp\n'}
+[30.856184] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp\n'}
+[30.856297] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp\n'}
+[30.856330] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp\n'}
+[30.856490] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp\n'}
+[30.856561] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/logger\n'}
+[30.856641] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/logger/Logger.hpp\n'}
+[30.856709] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/types\n'}
+[30.856785] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/types/SubMessageHeader.hpp\n'}
+[30.856843] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/types/Optional.hpp\n'}
+[30.856936] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/types/TopicPubSubType.hpp\n'}
+[30.856969] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/types/MessageHeader.hpp\n'}
+[30.857075] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/types/XRCETypes.hpp\n'}
+[30.857228] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/publisher\n'}
+[30.857303] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/publisher/Publisher.hpp\n'}
+[30.857370] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/object\n'}
+[30.857448] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/object/XRCEObject.hpp\n'}
+[30.857635] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/scheduler\n'}
+[30.857798] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/scheduler/PacketScheduler.hpp\n'}
+[30.857843] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/scheduler/Scheduler.hpp\n'}
+[30.857867] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/reader\n'}
+[30.857937] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/reader/Reader.hpp\n'}
+[30.858014] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/Agent.hpp\n'}
+[30.858110] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/subscriber\n'}
+[30.858222] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/subscriber/Subscriber.hpp\n'}
+[30.858254] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/requester\n'}
+[30.858336] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/requester/Requester.hpp\n'}
+[30.858368] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/topic\n'}
+[30.858436] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/topic/Topic.hpp\n'}
+[30.858528] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/replier\n'}
+[30.858617] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/replier/Replier.hpp\n'}
+[30.858652] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/p2p\n'}
+[30.858717] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/p2p/InternalClient.hpp\n'}
+[30.858785] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/p2p/InternalClientManager.hpp\n'}
+[30.858904] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils\n'}
+[30.858936] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/SeqNum.hpp\n'}
+[30.859063] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/SharedMutexPriority.hpp\n'}
+[30.859095] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/TokenBucket.hpp\n'}
+[30.859154] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/ArgumentParser.hpp\n'}
+[30.859285] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/Color.hpp\n'}
+[30.859348] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/Time.hpp\n'}
+[30.859419] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/Functions.hpp\n'}
+[30.859489] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/SharedMutex.hpp\n'}
+[30.859613] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/utils/Conversion.hpp\n'}
+[30.859644] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/visibility.hpp\n'}
+[30.859715] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware\n'}
+[30.859785] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fast\n'}
+[30.859855] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fast/FastEntities.hpp\n'}
+[30.859983] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp\n'}
+[30.860020] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/Middleware.hpp\n'}
+[30.860043] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/ced\n'}
+[30.860100] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/ced/CedEntities.hpp\n'}
+[30.860172] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp\n'}
+[30.860244] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds\n'}
+[30.860366] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp\n'}
+[30.860399] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp\n'}
+[30.860423] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/utils\n'}
+[30.860480] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/middleware/utils/Callbacks.hpp\n'}
+[30.860555] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/datareader\n'}
+[30.860665] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/datareader/DataReader.hpp\n'}
+[30.860824] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client\n'}
+[30.860878] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/session\n'}
+[30.860904] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/session/SessionInfo.hpp\n'}
+[30.860939] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/session/stream\n'}
+[30.861037] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/session/stream/InputStream.hpp\n'}
+[30.861149] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/session/stream/OutputStream.hpp\n'}
+[30.861181] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/session/Session.hpp\n'}
+[30.861282] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/client/ProxyClient.hpp\n'}
+[30.861409] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/datawriter\n'}
+[30.861527] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/datawriter/DataWriter.hpp\n'}
+[30.861565] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/message\n'}
+[30.861684] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/message/OutputMessage.hpp\n'}
+[30.861763] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/message/Packet.hpp\n'}
+[30.861920] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/message/InputMessage.hpp\n'}
+[30.861994] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/participant\n'}
+[30.862068] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/participant/Participant.hpp\n'}
+[30.862163] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/processor\n'}
+[30.862194] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/processor/Processor.hpp\n'}
+[30.862402] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake\n'}
+[30.862498] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake\n'}
+[30.862642] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/bin/MicroXRCEAgent\n'}
+[30.862752] (microxrcedds_agent) StdoutLine: {'line': b'-- Set runtime path of "/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/bin/MicroXRCEAgent" to ""\n'}
+[30.862856] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/agent/config.hpp\n'}
+[30.862889] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/LICENSE\n'}
+[30.863128] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake\n'}
+[30.863221] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake\n'}
+[30.863372] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent\n'}
+[30.863412] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib\n'}
+[30.863486] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicrocdr.so\n'}
+[30.863559] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicrocdr.so.2.0\n'}
+[30.863632] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicrocdr.so.2.0.1\n'}
+[30.863760] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include\n'}
+[30.863792] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/ucdr\n'}
+[30.863845] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/ucdr/config.h\n'}
+[30.863870] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/ucdr/microcdr.h\n'}
+[30.863904] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/ucdr/visibility.h\n'}
+[30.863977] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share\n'}
+[30.864051] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microcdr\n'}
+[30.864123] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microcdr/cmake\n'}
+[30.864261] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microcdr/cmake/microcdrTargets-release.cmake\n'}
+[30.864359] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microcdr/cmake/microcdrConfig.cmake\n'}
+[30.864433] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microcdr/cmake/microcdrTargets.cmake\n'}
+[30.864504] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microcdr/cmake/microcdrConfigVersion.cmake\n'}
+[30.864579] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent\n'}
+[30.864651] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib\n'}
+[30.864722] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_client.so.2.4.2\n'}
+[30.864857] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_client.so.2.4\n'}
+[30.864993] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/lib/libmicroxrcedds_client.so\n'}
+[30.865106] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include\n'}
+[30.865180] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr\n'}
+[30.865250] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client\n'}
+[30.865322] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/config.h\n'}
+[30.865394] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile\n'}
+[30.865465] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/multithread\n'}
+[30.865615] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/multithread/multithread.h\n'}
+[30.865687] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport\n'}
+[30.865759] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/custom\n'}
+[30.865831] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/custom/custom_transport.h\n'}
+[30.865904] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/serial\n'}
+[30.865975] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport_posix.h\n'}
+[30.866140] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport.h\n'}
+[30.866175] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport_platform.h\n'}
+[30.866249] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/serial/serial_transport_rtems_bsd_net.h\n'}
+[30.866312] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/can\n'}
+[30.866386] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/can/can_transport.h\n'}
+[30.866458] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/can/can_transport_posix.h\n'}
+[30.866530] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/stream_framing\n'}
+[30.866602] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/stream_framing/stream_framing_protocol.h\n'}
+[30.866675] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip\n'}
+[30.866748] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/ip.h\n'}
+[30.866820] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp\n'}
+[30.866891] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_freertos_plus_tcp.h\n'}
+[30.866966] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_windows.h\n'}
+[30.867037] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_rtems_bsd_net.h\n'}
+[30.867108] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_posix.h\n'}
+[30.867215] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport_posix_nopoll.h\n'}
+[30.867362] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/udp/udp_transport.h\n'}
+[30.867394] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp\n'}
+[30.867466] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_freertos_plus_tcp.h\n'}
+[30.867538] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix.h\n'}
+[30.867610] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_posix_nopoll.h\n'}
+[30.867682] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_windows.h\n'}
+[30.867744] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport.h\n'}
+[30.867817] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/transport/ip/tcp/tcp_transport_rtems_bsd_net.h\n'}
+[30.867888] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/discovery\n'}
+[30.867960] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/profile/discovery/discovery.h\n'}
+[30.868097] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/transport.h\n'}
+[30.868220] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/client.h\n'}
+[30.868300] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core\n'}
+[30.868406] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/communication\n'}
+[30.868466] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/communication/communication.h\n'}
+[30.868530] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/type\n'}
+[30.868593] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/type/xrce_types.h\n'}
+[30.868646] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session\n'}
+[30.868710] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/create_entities_ref.h\n'}
+[30.868783] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/session.h\n'}
+[30.868856] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/object_id.h\n'}
+[30.868910] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/write_access.h\n'}
+[30.868975] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream\n'}
+[30.869067] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/stream_storage.h\n'}
+[30.869205] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/output_best_effort_stream.h\n'}
+[30.869243] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/stream_id.h\n'}
+[30.869268] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/output_reliable_stream.h\n'}
+[30.869290] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/input_best_effort_stream.h\n'}
+[30.869312] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/seq_num.h\n'}
+[30.869333] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/input_reliable_stream.h\n'}
+[30.869353] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/stream/reliable_stream.h\n'}
+[30.869377] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/create_entities_xml.h\n'}
+[30.869397] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/create_entities_bin.h\n'}
+[30.869417] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/time_sync.h\n'}
+[30.869436] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/session_info.h\n'}
+[30.869456] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/read_access.h\n'}
+[30.869580] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/core/session/common_create_entities.h\n'}
+[30.869626] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/defines.h\n'}
+[30.869650] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/util\n'}
+[30.869673] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/util/ping.h\n'}
+[30.869694] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/util/time.h\n'}
+[30.869716] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/include/uxr/client/visibility.h\n'}
+[30.869793] (microxrcedds_agent) StdoutLine: {'line': b'-- Up-to-date: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share\n'}
+[30.869864] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_client\n'}
+[30.869936] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_client/cmake\n'}
+[30.870008] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientConfigVersion.cmake\n'}
+[30.870080] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientTargets-release.cmake\n'}
+[30.870152] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientTargets.cmake\n'}
+[30.870223] (microxrcedds_agent) StdoutLine: {'line': b'-- Installing: /home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/install/microxrcedds_agent/share/microxrcedds_client/cmake/microxrcedds_clientConfig.cmake\n'}
+[30.871106] (microxrcedds_agent) CommandEnded: {'returncode': 0}
+[30.875211] (-) TimerEvent: {}
+[30.885909] (microxrcedds_agent) JobEnded: {'identifier': 'microxrcedds_agent', 'rc': 0}
+[30.886522] (-) EventReactorShutdown: {}

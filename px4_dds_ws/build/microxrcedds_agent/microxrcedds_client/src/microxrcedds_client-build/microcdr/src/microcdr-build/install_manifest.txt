@@ -1,0 +1,10 @@
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0.1
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so.2.0
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/lib/libmicrocdr.so
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/microcdr.h
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/visibility.h
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/include/ucdr/config.h
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets.cmake
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrTargets-release.cmake
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfig.cmake
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/temp_install/microcdr-2.0.1/share/microcdr/cmake/microcdrConfigVersion.cmake

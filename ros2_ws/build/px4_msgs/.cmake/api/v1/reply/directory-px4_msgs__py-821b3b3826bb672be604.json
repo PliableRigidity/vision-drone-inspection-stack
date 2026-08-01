@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "px4_msgs__py",
+		"source" : "/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/ros2_ws/build/px4_msgs/px4_msgs__py"
+	}
+}

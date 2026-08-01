@@ -1,0 +1,12 @@
+# Hashes of file build rules.
+151e8fdff3e57c037b1ff3b4fc4cbb21 CMakeFiles/microcdr-complete
+3432f62b2696482e4927faffd11addaf microcdr/src/microcdr-stamp/microcdr-build
+4e8d3b189d98816dafb98a90b9528bf0 microcdr/src/microcdr-stamp/microcdr-configure
+87ccca106a606eeba7162a641b668fb9 microcdr/src/microcdr-stamp/microcdr-download
+a3954ef3b45ebfcfc2286ee00eb2eb55 microcdr/src/microcdr-stamp/microcdr-install
+5ce78eb96b40c1751c1ced5b282a58b0 microcdr/src/microcdr-stamp/microcdr-mkdir
+53fdaba58149da677a65fbeeac2699dc microcdr/src/microcdr-stamp/microcdr-patch
+07b7007bb42d80c8beae4427fb619303 uclient-prefix/src/uclient-stamp/uclient-download
+9cb32b5b805648ab4d69449454c65cac uclient-prefix/src/uclient-stamp/uclient-mkdir
+0d67ee83df7f2988364bb453670f2166 uclient-prefix/src/uclient-stamp/uclient-patch
+a8bdd71fce36f50ccdaa8fcb4f9a0215 uclient-prefix/src/uclient-stamp/uclient-update

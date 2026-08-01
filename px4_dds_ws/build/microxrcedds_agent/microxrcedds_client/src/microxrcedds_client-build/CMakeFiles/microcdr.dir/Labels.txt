@@ -1,0 +1,13 @@
+# Target labels
+ microcdr
+# Source files and their labels
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/microcdr
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/microcdr.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/CMakeFiles/microcdr-complete.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-build.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-configure.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-download.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-install.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-mkdir.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-patch.rule
+/home/ishaan/robotics-portfolio/vision-drone-inspection-stack/px4_dds_ws/build/microxrcedds_agent/microxrcedds_client/src/microxrcedds_client-build/microcdr/src/microcdr-stamp/microcdr-update.rule
